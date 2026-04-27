@@ -1,0 +1,157 @@
+:root {
+    --court-green: #2d5a27;
+    --court-green-dark: #21431d;
+    --shuttle-white: #ffffff;
+    --court-yellow: #ffcc00;
+    --surface: #f7faf7;
+    --text-main: #1f2b1d;
+    --text-muted: #5f6d5c;
+    --danger: #c0392b;
+    --radius: 0.75rem;
+    --shadow-soft: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+body {
+    background: linear-gradient(180deg, #f4f8f3 0%, #eef3ec 100%);
+    color: var(--text-main);
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+}
+
+.app-navbar {
+    background: var(--court-green);
+    box-shadow: var(--shadow-soft);
+}
+
+.app-navbar .navbar-brand,
+.app-navbar .nav-link,
+.app-navbar .navbar-toggler {
+    color: var(--shuttle-white);
+}
+
+.app-navbar .nav-link.active,
+.app-navbar .nav-link:hover,
+.app-navbar .nav-link:focus-visible {
+    color: var(--court-yellow);
+}
+
+.brand-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--court-yellow);
+    display: inline-block;
+}
+
+.role-badge {
+    background: var(--court-yellow);
+    color: #1e1e1e;
+    font-weight: 700;
+}
+
+.app-card {
+    background: var(--shuttle-white);
+    border: 1px solid #dce7d9;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-soft);
+}
+
+.section-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--court-green-dark);
+}
+
+.btn-theme {
+    background: var(--court-green);
+    color: var(--shuttle-white);
+    border: 1px solid var(--court-green);
+}
+
+.btn-theme:hover,
+.btn-theme:focus-visible {
+    background: var(--court-green-dark);
+    color: var(--shuttle-white);
+}
+
+.btn-accent {
+    background: var(--court-yellow);
+    color: #202020;
+    border: 1px solid #dfb200;
+}
+
+.btn-accent:hover,
+.btn-accent:focus-visible {
+    background: #f0c000;
+}
+
+.table-theme {
+    border-color: #dce7d9;
+}
+
+.table-theme thead th {
+    background: #e3efe0;
+    color: var(--court-green-dark);
+    border-color: #d0e0cc;
+}
+
+.table-theme tbody tr:hover {
+    background: #f3f8f2;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--court-green);
+    box-shadow: 0 0 0 0.2rem rgba(45, 90, 39, 0.2);
+}
+
+.form-note {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+.field-error {
+    color: var(--danger);
+    font-size: 0.88rem;
+    margin-top: 0.25rem;
+}
+
+.is-full {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.status-full {
+    background: #ececec;
+    color: #444;
+    border: 1px solid #cfcfcf;
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 0.2rem 0.45rem;
+    border-radius: 999px;
+}
+
+.site-footer {
+    border-top: 1px solid #dce7d9;
+    background: #f4f7f2;
+    color: var(--text-muted);
+}
+
+.empty-state {
+    border: 1px dashed #b8ccb3;
+    border-radius: var(--radius);
+    color: var(--text-muted);
+    background: #f8fcf7;
+}
+
+@media (max-width: 992px) {
+    .app-navbar .navbar-collapse {
+        padding-top: 0.75rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .section-title {
+        font-size: 1.1rem;
+    }
+}
